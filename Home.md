@@ -2,7 +2,7 @@ Welcome to the instagiffer wiki!
 
 This is a work in progress to fix this project.
 
-# Bugs
+# Submitting Bugs
 
 If you'd like to submit a bug please supply the following information
 
